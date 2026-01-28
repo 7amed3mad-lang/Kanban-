@@ -1,0 +1,39 @@
+/* Custom scrollbar for column lists */
+.task-list::-webkit-scrollbar {
+  width: 6px;
+}
+.task-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.task-list::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+
+/* Modal Animation Classes */
+.modal-open {
+  display: flex !important;
+}
+.modal-animate-in {
+  transform: scale(1) !important;
+  opacity: 1 !important;
+}
+
+/* Drag and Drop Visual Feedback */
+.task-card {
+  cursor: grab;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.task-card:active {
+  cursor: grabbing;
+}
+.task-card.dragging {
+  opacity: 0.5;
+  transform: scale(0.95);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+}
+
+.column-highlight {
+  background-color: #f1f5f9; /* slate-100 */
+  border: 2px dashed #6366f1; /* indigo-500 */
+}
